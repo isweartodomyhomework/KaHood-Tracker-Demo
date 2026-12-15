@@ -1,0 +1,9 @@
+.DS_Store
+/.env
+/.env.*
+/0A Useful Things.txt
+/database/archive/
+/database/connect copy.php
+/database/kahoodtracker.sql
+/admin/images/qr.webp
+/❌ onlinefood/
