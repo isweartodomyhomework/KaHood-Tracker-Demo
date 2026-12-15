@@ -2,8 +2,12 @@
 /.env
 /.env.*
 /0A Useful Things.txt
+
+# Keep local database backups and connection settings out of the public repo.
 /database/archive/
 /database/connect copy.php
 /database/kahoodtracker.sql
+
+# Keep the local payment QR image out of the public repo.
 /admin/images/qr.webp
 /❌ onlinefood/
